@@ -1,0 +1,13 @@
+date,year_month,category,amount,abs_amount,is_expense,day_of_week,merchant_norm
+2025-08-01,2025-08,Income,5000.0,5000.0,False,Friday,SALARY COMPANY PAYROLL
+2025-08-03,2025-08,Groceries,-120.45,120.45,True,Sunday,WALMART
+2025-08-03,2025-08,Other,-200.0,200.0,True,Sunday,UNKNOWN
+2025-08-05,2025-08,Entertainment,-15.99,15.99,True,Tuesday,NETFLIXCOM
+2025-08-07,2025-08,Utilities,-95.2,95.2,True,Thursday,UTILITY ELECTRICITY
+2025-08-09,2025-08,Other,-100.0,100.0,True,Saturday,UNKNOWN
+2025-08-10,2025-08,Food & Drinks,-23.4,23.4,True,Sunday,MCDONALDS NEW YORK
+2025-08-11,2025-08,Food & Drinks,-8.75,8.75,True,Monday,STARBUCKS STORE
+2025-08-12,2025-08,Transfers,-500.0,500.0,True,Tuesday,TO SAVINGS ACCT
+2025-08-15,2025-08,Shopping,-89.99,89.99,True,Friday,AMAZON
+2025-08-17,2025-08,Transport,-54.3,54.3,True,Sunday,GAS STATION SHELL
+2025-08-20,2025-08,Housing,-1200.0,1200.0,True,Wednesday,RENT APARTMENT
